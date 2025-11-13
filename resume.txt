@@ -1,0 +1,69 @@
+﻿Garvit Yadav
+
+
+Software Developer
+
+
+Jaipur, Rajasthan, India | garvityadav759@gmail.com | +91 8306207358 | LinkedIn | GitHub |
+________________
+
+
+Motivated and detail-oriented Computer Science graduate with experience in backend development, specializing in API development and integration. Proficient in Node.js, JavaScript, PostgreSQL, and implementing secure authentication protocols. Demonstrated ability to design scalable APIs and enhance data security. Excellent problem-solving, communication, and team collaboration skills. Willing to relocate based on job requirements.
+________________
+
+
+
+
+SKILLS
+* Programming Languages: JavaScript, TypeScript, Python
+* Backend Technologies: Node.js, PostgreSQL, MongoDB
+* Frontend: React (basic)
+* Tools: Git, Postman, VS Code, N8N
+________________
+
+
+Professional Experience
+
+Low-code Automation Developer – Emaic Technologies | May 2025 - Present
+
+* Engineered complex workflow automations and integrations using n8n to streamline influencer data retrieval, centralized token management, and cross-platform KPI analytics, reducing manual errors and increasing operational efficiency.
+* Developed advanced review automation, social and web scraper tools, and robust cloud pipelines connecting Airtable, Google Sheets, Apify, Hubspot, and external APIs, ensuring seamless data consistency and scalability.
+
+* Built and deployed a Retrieval-Augmented Generation (RAG) chatbot leveraging Pinecone vector storage and custom document ingestion, delivering efficient internal document Q&A support.
+
+* Led key initiatives improving SEO monitoring, influencer engagement analytics, and validation bots, consistently aligning automation solutions to strategic product goals
+
+
+Backend Developer – Financial Automation Bot (Freelance) | May 2023 - Dec 2023
+   * Developed backend services from scratch for a financial investment automation bot.
+   * Built scalable microservices to handle user data, exchange credentials, and real-time strategy execution.
+   * Integrated APIs from exchanges like Binance and Fyers, managing authentication and transaction logic.
+
+
+Backend Developer – Konstant Infosolutions Pvt. Ltd. | April 2022 - June 2022
+   * Enhanced and maintained a packers and movers app by contributing to an existing codebase.
+   * Developed authentication features for different user roles (users, admins, and fleet owners).
+   * Collaborated with cross-functional teams to troubleshoot and resolve app issues.
+Node.js Intern – Hawkscode Softwares | January 2021 - June 2021
+   * Developed a RESTful API to facilitate communication between front-end and backend systems.
+   * Ensured API scalability, reliability, and security by applying best practices.
+   * Participated in collaborative troubleshooting and optimization efforts.
+________________
+
+
+
+
+Education
+Bachelor of Technology (B.Tech) in Computer Science and Engineering,
+JECRC University | June 2017–June 2021
+________________
+
+
+
+
+CERTIFICATIONS
+   * #Node.js Tutorial and Project - Udemy
+   * #Legacy JavaScript Algorithms and Data Structures - freeCodeCamp
+   * #Backend Development and APIs - freeCodeCamp
+Leadership & Achievements
+   * SSB Recommendation: Successfully cleared the Service Selection Board (SSB) for the Indian Armed Forces, showcasing resilience, leadership, and decision-making skills.
